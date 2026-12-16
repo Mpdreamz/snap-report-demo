@@ -53,7 +53,7 @@ public static class Cart
 /// <summary>A small PNG drawn without a library: a colour square on a dark ground.</summary>
 public static class Badge
 {
-	public static byte[] Png(byte r = 159, byte g = 201, byte b = 234)
+	public static byte[] Png(byte r = 198, byte g = 221, byte b = 122)
 	{
 		const int size = 64;
 		var raw = new byte[size * (size * 3 + 1)];
