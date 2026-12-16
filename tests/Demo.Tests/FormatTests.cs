@@ -26,6 +26,12 @@ public class ApiTests
 	public void PublicApi() => typeof(Demo.Lib.Widget).Assembly.Should().MatchApiSnapshot();
 }
 
+public class InvoiceTests
+{
+	[Test]
+	public void Renders() => "Invoice 42\nTotal: 41.50 EUR\n".Should().MatchSnapshot();
+}
+
 public class BadgeTests
 {
 	[Test]
@@ -36,14 +42,14 @@ public static class Cart
 {
 	public static string ToJson() => """
 		{
-		  "customer": { "name": "Ada", "tier": "gold" },
+		  "customer": { "name": "Ada", "tier": "silver" },
 		  "lines": [ { "sku": "kb-01", "qty": 1, "price": 29.0 }, { "sku": "ms-02", "qty": 2, "price": 6.5 } ]
 		}
 		""";
 
 	public static string ToYaml() => """
 		service: shop
-		replicas: 2
+		replicas: 5
 		features:
 		  - search
 		  - checkout
@@ -53,7 +59,7 @@ public static class Cart
 /// <summary>A small PNG drawn without a library: a colour square on a dark ground.</summary>
 public static class Badge
 {
-	public static byte[] Png(byte r = 159, byte g = 201, byte b = 234)
+	public static byte[] Png(byte r = 255, byte g = 161, byte b = 152)
 	{
 		const int size = 64;
 		var raw = new byte[size * (size * 3 + 1)];
