@@ -2,7 +2,9 @@ namespace Demo.Lib;
 
 public class Widget
 {
-	public string Name { get; set; } = "";
+	public int Resize(int factor, bool keepRatio) => factor;
 
-	public int Resize(int factor) => factor;
+	public void Reset()
+	{
+	}
 }
