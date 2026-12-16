@@ -11,5 +11,5 @@ public class GreetingTests
 
 public static class Greeting
 {
-	public static string Render(string name) => $"Hi, {name}!\nWelcome to the demo, enjoy.\n";
+	public static string Render(string name) => $"Hello, {name}!\nWelcome to the demo.\n";
 }
