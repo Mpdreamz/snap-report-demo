@@ -1,2 +1,6 @@
-# verified files touched by the test run that started 2026-12-16T15:12:02Z
+# verified files touched by the test run that started 2026-12-16T18:43:13Z
+ApiTests/PublicApi.verified.api
+BadgeTests/Draws.verified.png
+CartTests/Serializes.verified.json
+ConfigTests/Loads.verified.yml
 GreetingTests/Renders.verified.txt

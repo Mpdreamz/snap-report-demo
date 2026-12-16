@@ -1,0 +1,18 @@
+{
+  "customer": {
+    "name": "Ada",
+    "tier": "gold"
+  },
+  "lines": [
+    {
+      "sku": "kb-01",
+      "qty": 1,
+      "price": 29.0
+    },
+    {
+      "sku": "ms-02",
+      "qty": 2,
+      "price": 6.5
+    }
+  ]
+}

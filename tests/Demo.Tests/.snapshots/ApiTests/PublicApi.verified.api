@@ -1,0 +1,7 @@
+assembly Demo.Lib
+
+namespace Demo.Lib
+  class Widget
+    Widget()
+    string Name { get; set; }
+    int Resize(int factor)

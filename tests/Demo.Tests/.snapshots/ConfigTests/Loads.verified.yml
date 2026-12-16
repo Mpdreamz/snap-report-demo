@@ -1,0 +1,5 @@
+service: shop
+replicas: 2
+features:
+  - search
+  - checkout

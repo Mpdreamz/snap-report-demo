@@ -8,7 +8,13 @@
   <ItemGroup>
     <PackageReference Include="TUnit" Version="*" />
     <PackageReference Include="AwesomeAssertions" Version="*" />
-    <PackageReference Include="Nullean.Snapshots.AwesomeAssertions" Version="0.25.0" />
-    <PackageReference Include="Nullean.Snapshots.TUnit" Version="0.25.0" />
+    <PackageReference Include="System.IO.Hashing" Version="*" />
+    <PackageReference Include="Nullean.Snapshots.AwesomeAssertions" Version="0.26.0" />
+    <PackageReference Include="Nullean.Snapshots.TUnit" Version="0.26.0" />
+    <PackageReference Include="Nullean.Snapshots.Json" Version="0.26.0" />
+    <PackageReference Include="Nullean.Snapshots.Yaml" Version="0.26.0" />
+    <PackageReference Include="Nullean.Snapshots.PublicApi" Version="0.26.0" />
+    <PackageReference Include="Nullean.Snapshots.Images.Assertions" Version="0.26.0" />
+    <ProjectReference Include="../../src/Demo.Lib/Demo.Lib.csproj" />
   </ItemGroup>
 </Project>
