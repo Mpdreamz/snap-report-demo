@@ -36,8 +36,8 @@ public static class Cart
 {
 	public static string ToJson() => """
 		{
-		  "customer": { "name": "Ada", "tier": "gold" },
-		  "lines": [ { "sku": "kb-01", "qty": 1, "price": 29.0 }, { "sku": "ms-02", "qty": 2, "price": 6.5 } ]
+		  "customer": { "name": "Ada", "tier": "silver", "token": "ghp_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+		  "lines": [ { "sku": "kb-01", "qty": 1, "price": 29.0 }, { "sku": "ms-02", "qty": 3, "price": 6.5 }, { "sku": "hd-09", "qty": 1, "price": 12.0 } ]
 		}
 		""";
 
