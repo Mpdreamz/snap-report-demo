@@ -43,10 +43,11 @@ public static class Cart
 
 	public static string ToYaml() => """
 		service: shop
-		replicas: 2
+		replicas: 3
 		features:
 		  - search
 		  - checkout
+		  - recommendations
 		""";
 }
 
