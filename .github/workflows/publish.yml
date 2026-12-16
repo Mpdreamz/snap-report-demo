@@ -12,9 +12,6 @@ jobs:
     if: ${{ github.event.workflow_run.event == 'pull_request' }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-dotnet@v4
-        with:
-          dotnet-version: 10.0.x
       - uses: actions/download-artifact@v4
         continue-on-error: true # no artifact means nothing differed
         with:
